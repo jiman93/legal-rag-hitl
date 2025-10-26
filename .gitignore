@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.local
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data (don't commit large files)
+data/raw/*.pdf
+data/processed/
+data/vector_store/
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Frontend
+node_modules/
+.next/
+out/
+dist/
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/backend/venv/
+backend/.env
+data/vector_store/
+data/*.json
+*.pyc
+__pycache__/
